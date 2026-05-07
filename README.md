@@ -33,8 +33,6 @@ The most advanced part. A quadrotor drone is modelled with full 6-degree-of-free
 
 ## Prerequisites
 
-- Calculus and linear algebra
-- Basic understanding of differential equations
 - Python 3.x or MATLAB R2019b+
 
 See each part's README for specific library requirements.
